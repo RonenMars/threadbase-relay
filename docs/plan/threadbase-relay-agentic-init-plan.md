@@ -957,6 +957,8 @@ Ensure:
 
 ## Phase 8 — Production hardening
 
+Tracked in [#16](https://github.com/RonenMars/threadbase-relay/issues/16).
+
 Implement:
 
 - rate limits
@@ -1068,6 +1070,8 @@ The relay feature is not complete if direct mode regresses.
 ---
 
 # 20. Real-Device QA
+
+Tracked in [threadbase#34](https://github.com/RonenMars/threadbase/issues/34).
 
 Before calling relay beta-ready, manually validate:
 
